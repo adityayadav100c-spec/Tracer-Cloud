@@ -42,7 +42,7 @@ concurrency:
 jobs:
   promote:
     name: terraform apply image_tag=${{ inputs.image_tag }}
-    if: github.repository == 'Tracer-Cloud/opensre'
+    if: github.repository == 'adityayadav100c-spec/Tracer-Cloud'
     runs-on: ubuntu-latest
     timeout-minutes: 10
 

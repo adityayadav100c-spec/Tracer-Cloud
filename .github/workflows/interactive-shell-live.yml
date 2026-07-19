@@ -83,7 +83,7 @@ jobs:
     # secrets, so they skip the live job (the no-LLM turn-checks job above
     # still gates them) instead of failing the credential-validation step.
     if: >-
-      github.repository == 'Tracer-Cloud/opensre' &&
+      github.repository == 'adityayadav100c-spec/Tracer-Cloud' &&
       (github.event_name != 'pull_request' || github.event.pull_request.head.repo.fork == false)
     name: turn-live shard ${{ matrix.shard_index }}
     runs-on: ubuntu-latest

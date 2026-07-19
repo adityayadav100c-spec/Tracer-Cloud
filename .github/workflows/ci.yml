@@ -327,7 +327,7 @@ jobs:
     timeout-minutes: 15
 
     if: >-
-      github.repository == 'Tracer-Cloud/opensre' &&
+      github.repository == 'adityayadav100c-spec/Tracer-Cloud' &&
       (github.event_name == 'push' ||
       (
         github.event_name == 'pull_request' &&
@@ -365,7 +365,7 @@ jobs:
 
   should-run-thorough:
     runs-on: ubuntu-latest
-    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.repository == 'Tracer-Cloud/opensre'
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.repository == 'adityayadav100c-spec/Tracer-Cloud'
     outputs:
       thorough: ${{ steps.filter.outputs.thorough }}
     steps:
@@ -393,7 +393,7 @@ jobs:
     if: >-
       github.event_name == 'push' &&
       github.ref == 'refs/heads/main' &&
-      github.repository == 'Tracer-Cloud/opensre' &&
+      github.repository == 'adityayadav100c-spec/Tracer-Cloud' &&
       needs.should-run-thorough.outputs.thorough == 'true'
     timeout-minutes: 30
 

@@ -36,7 +36,7 @@ from platform.deployment.gateway.stack import (
 logger = logging.getLogger(__name__)
 
 _SERVICE_FILE = Path(__file__).parent / "systemd" / "opensre-gateway.service"
-_OPENSRE_REPO = "Tracer-Cloud/opensre"
+_OPENSRE_REPO = "adityayadav100c-spec/Tracer-Cloud"
 
 _BUILDER_ROLE_SUFFIX = "-bake-role"
 _BUILDER_PROFILE_SUFFIX = "-bake-profile"

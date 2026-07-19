@@ -6,7 +6,7 @@ WHEN TO USE (call this skill when the user ask matches any of these):
 - Architecture audit / architecture review / architecture violations
 - Structural summary of a codebase (what it does, hotspots, debt themes,
   recommended refactor sequencing) — not a one-line README paraphrase
-- Phrases like: "audit Tracer-Cloud/opensre", "find architecture issues",
+- Phrases like: "audit adityayadav100c-spec/Tracer-Cloud", "find architecture issues",
   "summarize this repo's architecture", "what's wrong with the layering",
   "find huge files / shims", "architecture report for owner/repo"
 

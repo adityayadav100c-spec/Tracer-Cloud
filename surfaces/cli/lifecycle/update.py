@@ -8,11 +8,11 @@ import sys
 from config.version import get_opensre_version
 
 _MAIN_BUILD_RELEASE_API = (
-    "https://api.github.com/repos/Tracer-Cloud/opensre/releases/tags/main-build"
+    "https://api.github.com/repos/adityayadav100c-spec/Tracer-Cloud/releases/tags/main-build"
 )
 _INSTALL_SCRIPT = "https://install.opensre.com"
 _INSTALL_SCRIPT_PS1 = "https://install.opensre.com"
-_MAIN_BUILD_RELEASE_URL = "https://github.com/Tracer-Cloud/opensre/releases/tag/main-build"
+_MAIN_BUILD_RELEASE_URL = "https://github.com/adityayadav100c-spec/Tracer-Cloud/releases/tag/main-build"
 _VERSION_FROM_RELEASE_BODY = re.compile(r"Version:\s*`([^`\n]+)`", re.IGNORECASE)
 _MAIN_BUILD_SHA_SUFFIX = re.compile(r"\+main\.([0-9a-f]+)$", re.IGNORECASE)
 

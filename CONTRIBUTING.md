@@ -4,7 +4,7 @@ Welcome to OpenSRE
 
 ## Quick Links
 
-- **GitHub:** [https://github.com/Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre)
+- **GitHub:** [https://github.com/adityayadav100c-spec/Tracer-Cloud](https://github.com/adityayadav100c-spec/Tracer-Cloud)
 - **Discord:** [https://discord.gg/opensre](https://discord.gg/opensre)
 - **X/Twitter:** [@open_sre](https://x.com/open_sre)
 
@@ -14,9 +14,9 @@ Looking for a safe first contribution? See [Good First Issues](docs/good-first-i
 
 Use the path that matches the kind of contribution you want to make:
 
-1. **Bugs & small fixes** -> Open a PR. If you need to file an issue first, use the [bug report template](https://github.com/Tracer-Cloud/opensre/issues/new?template=bug_report.yml).
-2. **New features or behavioral changes** -> Start with a [feature request](https://github.com/Tracer-Cloud/opensre/issues/new?template=feature_request.yml) or ask in Discord before coding. Most feature ideas are better shipped as third-party plugins via the plugin SDK.
-3. **Improvements tied to concrete work** -> Use the [improvement template](https://github.com/Tracer-Cloud/opensre/issues/new?template=improvement.yml) when proposing a focused refactor, optimization, or quality improvement.
+1. **Bugs & small fixes** -> Open a PR. If you need to file an issue first, use the [bug report template](https://github.com/adityayadav100c-spec/Tracer-Cloud/issues/new?template=bug_report.yml).
+2. **New features or behavioral changes** -> Start with a [feature request](https://github.com/adityayadav100c-spec/Tracer-Cloud/issues/new?template=feature_request.yml) or ask in Discord before coding. Most feature ideas are better shipped as third-party plugins via the plugin SDK.
+3. **Improvements tied to concrete work** -> Use the [improvement template](https://github.com/adityayadav100c-spec/Tracer-Cloud/issues/new?template=improvement.yml) when proposing a focused refactor, optimization, or quality improvement.
 4. **Refactor-only PRs** -> Do not open one unless a maintainer explicitly asked for it as part of a real fix.
 5. **Test/CI-only PRs for known `main` failures** -> Do not open one unless the change is required to validate a real fix the maintainers asked for.
 6. **Questions** -> Use the docs, email [support@opensre.com](mailto:support@opensre.com), or ask in Discord [#contribute](http://discord.gg/opensre). GitHub Issues are for actionable work.
@@ -126,7 +126,7 @@ pytestmark = pytest.mark.synthetic
 
 Without this marker the new file silently runs in **zero** standard CI configurations. The pattern is already in `tests/synthetic/rds_postgres/test_suite.py`; new files in the same tree should follow it.
 
-See [#1671](https://github.com/Tracer-Cloud/opensre/issues/1671) for the meta-issue tracking this discoverability gap.
+See [#1671](https://github.com/adityayadav100c-spec/Tracer-Cloud/issues/1671) for the meta-issue tracking this discoverability gap.
 
 ### 4. Run Local Checks (Required Before PR)
 
@@ -245,7 +245,7 @@ make build
 
 ## Reporting Bugs
 
-Use the **[bug report template](https://github.com/Tracer-Cloud/opensre/issues/new?template=bug_report.yml)** when creating an issue. It guides you to include:
+Use the **[bug report template](https://github.com/adityayadav100c-spec/Tracer-Cloud/issues/new?template=bug_report.yml)** when creating an issue. It guides you to include:
 
 - **Summary:** One-line description of the bug (specific, not vague)
 - **Expected behavior:** What should happen
@@ -279,7 +279,7 @@ Error: exit code 0
 
 ## Requesting Features
 
-Use the **[feature request template](https://github.com/Tracer-Cloud/opensre/issues/new?template=feature_request.yml)** to propose new functionality. It guides you to clarify:
+Use the **[feature request template](https://github.com/adityayadav100c-spec/Tracer-Cloud/issues/new?template=feature_request.yml)** to propose new functionality. It guides you to clarify:
 
 - **Problem statement:** Why do we need this? (focus on the problem, not solution)
 - **Proposed solution:** How should it work? (specific and concrete with examples)
@@ -290,7 +290,7 @@ Use the **[feature request template](https://github.com/Tracer-Cloud/opensre/iss
 
 ## Suggesting Improvements
 
-Use the **[improvement template](https://github.com/Tracer-Cloud/opensre/issues/new?template=improvement.yml)** to propose refactors, optimizations, or quality improvements. It requires:
+Use the **[improvement template](https://github.com/adityayadav100c-spec/Tracer-Cloud/issues/new?template=improvement.yml)** to propose refactors, optimizations, or quality improvements. It requires:
 
 - **Current state:** How does it work now? (with code references)
 - **Desired state:** How should it work instead?

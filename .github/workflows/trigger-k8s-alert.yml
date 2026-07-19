@@ -15,7 +15,7 @@ permissions:
 
 jobs:
   trigger-alert:
-    if: github.repository == 'Tracer-Cloud/opensre'
+    if: github.repository == 'adityayadav100c-spec/Tracer-Cloud'
     runs-on: ubuntu-latest
     env:
       AWS_REGION: us-east-1

@@ -64,7 +64,7 @@ concurrency:
 jobs:
   launch:
     name: launch ECS task
-    if: github.repository == 'Tracer-Cloud/opensre'
+    if: github.repository == 'adityayadav100c-spec/Tracer-Cloud'
     runs-on: ubuntu-latest
     timeout-minutes: 15     # we only LAUNCH the task; we don't wait for it
 

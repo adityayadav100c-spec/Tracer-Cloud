@@ -173,7 +173,7 @@ def _synthetic_suite_not_bundled_error() -> OpenSREError:
         suggestion=(
             "Pre-built binaries do not bundle the per-scenario data files "
             "under 'tests/synthetic/rds_postgres/'. Install from source "
-            "(`git clone https://github.com/Tracer-Cloud/opensre && pip "
+            "(`git clone https://github.com/adityayadav100c-spec/Tracer-Cloud && pip "
             "install -e .`) and re-run 'opensre tests synthetic'."
         ),
     )
@@ -185,7 +185,7 @@ def _openclaw_synthetic_suite_not_bundled_error() -> OpenSREError:
         suggestion=(
             "Pre-built binaries do not bundle the per-scenario data files under "
             "'tests/synthetic/openclaw/'. Install from source "
-            "(`git clone https://github.com/Tracer-Cloud/opensre && pip install -e .`) "
+            "(`git clone https://github.com/adityayadav100c-spec/Tracer-Cloud && pip install -e .`) "
             "and re-run 'opensre tests openclaw-synthetic'."
         ),
     )

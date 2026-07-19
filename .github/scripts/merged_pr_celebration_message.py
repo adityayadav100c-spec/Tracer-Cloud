@@ -98,7 +98,7 @@ templates: list[str] = [
 ]
 
 # GIFs are repo-hosted under .github/assets/celebrations/ so GitHub's own CDN serves them.
-_base = "https://raw.githubusercontent.com/Tracer-Cloud/opensre/main/.github/assets/celebrations"
+_base = "https://raw.githubusercontent.com/adityayadav100c-spec/Tracer-Cloud/main/.github/assets/celebrations"
 gif_blocks: list[str] = [
     f"\n\n![]({_base}/party.gif)",
     f"\n\n![]({_base}/celebrate.gif)",

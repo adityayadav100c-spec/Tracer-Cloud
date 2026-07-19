@@ -22,7 +22,7 @@ permissions:
 
 jobs:
   analyze:
-    if: github.repository == 'Tracer-Cloud/opensre'
+    if: github.repository == 'adityayadav100c-spec/Tracer-Cloud'
     name: Analyze (python)
     runs-on: ubuntu-latest
 

@@ -22,7 +22,7 @@ concurrency:
 
 jobs:
   build-and-push:
-    if: github.repository == 'Tracer-Cloud/opensre'
+    if: github.repository == 'adityayadav100c-spec/Tracer-Cloud'
     runs-on: ubuntu-latest
     env:
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
